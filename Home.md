@@ -1,5 +1,5 @@
 
-[라잇]()
+[라잇](https://docs.google.com/presentation/d/1pG0hDXif30pSpCe6-Wcatd6tWsNcjOlXlEr8d1MY0ag/edit#slide=id.g25461392ae8_0_5157)
 
 [윤생](https://docs.google.com/presentation/d/15OflWJ0wk-LJCE2dW64ixIHKBOCUCbseLu-lPxLCCC8/edit?usp=sharing)
 
