@@ -9,4 +9,4 @@
 
 [하디](https://docs.google.com/presentation/d/1P0dYJ3x3K-TwQXDBy_iZMeFz0OgdjIzGT8vutL067NI/edit?usp=sharing)
 
-[레오](https://docs.google.com/presentation/d/1UZyiONmrAb2IWXdXs-Qq8_nH_IE8_GHZ_UwTf719868/edit#slide=id.g25461392ae8_2_42)
+[레오](https://docs.google.com/presentation/d/1UZyiONmrAb2IWXdXs-Qq8_nH_IE8_GHZ_UwTf719868/edit?usp=sharing)
