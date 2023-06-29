@@ -6,3 +6,5 @@
 [레고](https://docs.google.com/presentation/d/1VlBgq8EbQZzHWaHX637ulFOgPcJjvgjWQDbsPD9nRx8/edit?usp=sharing)
 
 [제나](https://docs.google.com/presentation/d/1dSX3I4QO6wCS7ybiIE731KONsQoTyb0sSayUlCAcmzM/edit?usp=sharing)
+
+[하디](https://docs.google.com/presentation/d/1P0dYJ3x3K-TwQXDBy_iZMeFz0OgdjIzGT8vutL067NI/edit?usp=sharing)
