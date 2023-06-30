@@ -11,4 +11,4 @@
 
 [레오](https://docs.google.com/presentation/d/1UZyiONmrAb2IWXdXs-Qq8_nH_IE8_GHZ_UwTf719868/edit?usp=sharing)
 
-[깃짱](https://docs.google.com/presentation/d/1GPRnoANHXY1FKnjTq-dM43QrHKnzcamcCcx54900ZA4/edit)
+[깃짱](https://docs.google.com/presentation/d/1GPRnoANHXY1FKnjTq-dM43QrHKnzcamcCcx54900ZA4/edit?usp=sharing)
