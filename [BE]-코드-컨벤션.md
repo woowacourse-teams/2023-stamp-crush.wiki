@@ -57,10 +57,8 @@ Repository 인터페이스를 구현한 클래스 -> 예. MemberJpaRepository (D
 
 ### 4.1. Language
 
-Java 11 => 좀더 알아보기로~ 
-
-11 하디 깃짱
-17 레오
+Java 17
+SpringBoot 3.1.1
 
 ### 4.2. Framework
 
