@@ -67,7 +67,7 @@ Spring Data JPA
 
 ### 4.3. Documentation
 
-Swagger
+Swagger, RestDocs
 
 ### 4.4. Logging
 
@@ -96,7 +96,7 @@ Kubernetes
 
 ### 4.9. ETC
 
-OAuth2 & JWT (개발 시점에 추가적으로 리서치해서 정하기)
+OAuth2 & JWT
 Sub-Module
 
 ### 4.10. 추후 도입 예정
