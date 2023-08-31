@@ -57,17 +57,18 @@ Repository 인터페이스를 구현한 클래스 -> 예. MemberJpaRepository (D
 
 ### 4.1. Language
 
-Java 17
-SpringBoot 3.1.1
+Java 17   
 
 ### 4.2. Framework
 
-Spring Boot
-Spring Data JPA
+Spring Boot 3.1.1   
+Spring Data JPA   
 
 ### 4.3. Documentation
 
 Swagger, RestDocs
+
+- 시각화 UI 가 잘 되어 있는 Swagger 의 장점과 테스트 코드가 성공해야만 문서 작성에 성공하는 RestDocs 의 장점을 둘 다 살리기 위해 사용
 
 ### 4.4. Logging
 
@@ -80,26 +81,34 @@ JUnit5
 ### 4.6. Database
 
 MySQL (Prod, Dev, Local)
+- 프로젝트 팀원들에게 가장 익숙한 DBMS 여서 선정
+
 H2 (Test)
 
 ### 4.7. Build
 
 Jenkins
+- 구글 트렌드 검색 시 가장 많이 검색되고 자료도 많은 서비스여서 트러블 슈팅이 용이할 것이라고 생각해 선정   
+       
+Github actions   
+- 테스트 통과시에만 코드 병합이 되도록 강제하기 위해 Github actions 추가   
 
-### 4.8. Deployment
+### 4.8. Deployment   
 
 AWS EC2
+- On-premise 를 구축할 환경이 되지 않아 클라우드 서비스 사용   
+      
 AWS S3
-TLS
+- 이미지 저장을 위해 사용   
+      
 Docker
-Kubernetes
+- 프로젝트 종료 이후에 개인 클라우드에서 동일한 실행 환경을 구축하기 위해 사용   
 
 ### 4.9. ETC
 
 OAuth2 & JWT
+- 사용자에게 간편하게 로그인/회원가입을 제공하기 위해 사용   
+- 세션 정보를 저장하기 위한 DB 를 구축하는데 어려움을 느껴서 JWT 사용    
+
 Sub-Module
-
-### 4.10. 추후 도입 예정
-
-QueryDSL
-Multi-Module
+- 민감정보를 안전하게 관리하기 위해 사용
