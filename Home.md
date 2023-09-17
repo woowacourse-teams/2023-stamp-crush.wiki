@@ -1,4 +1,5 @@
 # 서비스 소개글
+![파일론](https://github.com/woowacourse-teams/2023-stamp-crush/assets/62367797/cd0ed4ff-b74b-48a4-95b1-3f21ee944119)
 
 여기 카페사장님들이 있습니다.
 
