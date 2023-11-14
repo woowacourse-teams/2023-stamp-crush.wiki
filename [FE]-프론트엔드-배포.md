@@ -18,15 +18,16 @@
 node를 설치합니다. node를 설치하는 과정은 다양한데, 공식문서에 기반해 설치를 하는 방법을 추천합니다.
 - https://github.com/nodejs/help/wiki/Installation#how-to-install-nodejs-via-binary-archive-on-linux
 - https://nodejs.org/en/download/package-manager
-### 주의사항
-- 스탬프크러쉬에서 사용하는 노드의 버전은 18이상입니다. 가급적 최신버전(v20.9.0)을 설치하시기를 권장합니다.
-- 인스턴스 내에서 다른 노드 버전을 사용해야한다면 nvm을 설치해주세요.
 
 node가 잘 설치되었는지 확인합니다.
 ```sh
 node -v
 npm -v
 ```
+
+### 주의사항
+- 스탬프크러쉬에서 사용하는 노드의 버전은 18이상입니다. 가급적 최신버전(v20.9.0)을 설치하시기를 권장합니다.
+- 인스턴스 내에서 다른 노드 버전을 사용해야한다면 nvm을 설치해주세요.
 
 ## 2. 저장소 가져오기 및 세팅
 이 위키가 있는 저장소를 클론해옵니다. 현재 위치는 홈 디렉토리라고 가정합니다.
@@ -46,6 +47,11 @@ git pull <원본 remote 주소의 별칭> <배포하려는 브랜치>
 npm install
 ```
 ## 3. 빌드 및 배포
+npm 설치가 완료되었으면 빌드를 실행합니다.
+```sh
+# 작업 위치: ~/2023-stamp-crush/frontend
+npm run build
+```
 빌드가 완료 되었으면 `frontend` 디렉토리에 `dist`가 생성됩니다. 이 디렉토리가 빌드된 내용물이 있는 파일입니다.
 
 이 파일을 서빙해주기 위해 nginx를 사용합니다. 먼저, nginx 설정을 프로젝트에 맞게 설정해줍니다.
